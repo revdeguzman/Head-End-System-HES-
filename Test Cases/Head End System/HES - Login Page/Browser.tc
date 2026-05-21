@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Browser</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3650b571-1e5b-4e8b-932d-28a23e2863cd</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8e0a7bdc-34a3-41f4-8576-6942accdd034</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'https://8.222.145.11:9440/#/login'</defaultValue>
+      <description></description>
+      <id>8e0a7bdc-34a3-41f4-8576-6942accdd034</id>
+      <masked>false</masked>
+      <name>Web_URL</name>
+   </variable>
+</TestCaseEntity>

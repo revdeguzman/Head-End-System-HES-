@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>Test Execution</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>f177762c-115e-44a4-9985-b8685ec89c5d</testSuiteGuid>
+   <testCaseLink>
+      <guid>36d4266f-d004-44a7-be9d-f4ba89e286b9</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Head End System/HES - Login Page/Browser</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>8e0a7bdc-34a3-41f4-8576-6942accdd034</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>91f27d28-f506-43b2-9c27-1557b311c292</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Head End System/HES - Login Page/Login Credentials</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>1be97d9f-5767-4d28-a417-d3e926e837d8</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Sign in Credentials</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>1be97d9f-5767-4d28-a417-d3e926e837d8</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Username</value>
+         <variableId>76283024-8c8d-4adb-be9b-1cc2cb05e143</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>1be97d9f-5767-4d28-a417-d3e926e837d8</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Password</value>
+         <variableId>cec1e66c-ff7e-4409-89f4-5022bea42fb1</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>1be97d9f-5767-4d28-a417-d3e926e837d8</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Dropdown</value>
+         <variableId>6d0b2105-f5fc-49d7-b802-f5dd46f791a7</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>
